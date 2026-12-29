@@ -1,0 +1,11 @@
+# Dépendances optionnelles
+#
+# 1) Embeddings sémantiques pour le matching (≈ 1 Go avec PyTorch CPU).
+#    Le modèle est téléchargé depuis HuggingFace au premier usage.
+#    Sans ce paquet, SmartJob utilise automatiquement une composante
+#    sémantique LSA (TF-IDF + SVD) de scikit-learn.
+sentence-transformers>=3.0
+
+# 2) Scraping de pages dynamiques (JavaScript) pour l'import d'offres par URL.
+#    Après installation : python -m playwright install chromium
+playwright>=1.44

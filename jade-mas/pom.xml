@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Construction Maven (alternative à build.sh). JADE 4.6.0 n'étant pas publié sur Maven Central,
+  le jar fourni dans lib/ est référencé en portée « system ».
+    mvn package          → target/smartjob-mas-1.0.0.jar
+    mvn test             → tests JUnit (JSON + plateforme JADE réelle)
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.smartjob</groupId>
+  <artifactId>smartjob-mas</artifactId>
+  <version>1.0.0</version>
+  <name>SmartJob — système multi-agents JADE</name>
+
+  <properties>
+    <maven.compiler.release>17</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.tilab.jade</groupId>
+      <artifactId>jade</artifactId>
+      <version>4.6.0</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/jade-4.6.0.jar</systemPath>
+    </dependency>
+    <dependency>
+      <groupId>commons-codec</groupId>
+      <artifactId>commons-codec</artifactId>
+      <version>1.3</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/commons-codec-1.3.jar</systemPath>
+    </dependency>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>4.12</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.3.0</version>
+        <configuration>
+          <archive>
+            <manifest>
+              <mainClass>com.smartjob.mas.SmartJobPlatform</mainClass>
+            </manifest>
+          </archive>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.2.5</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>

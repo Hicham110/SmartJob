@@ -1,0 +1,42 @@
+# Configuration privée (seul le modèle est versionné)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.streamlit/secrets.toml
+
+# Données et documents utilisateurs
+data/jobs/
+data/*.db*
+**/*.sqlite*
+**/*.db
+**/*.db-journal
+documents/uploads/
+documents/generated/
+logs/
+.run/
+APDescription.txt
+MTPs-Main-Container.txt
+
+# Dépendances et artefacts générés
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+interface-react/node_modules/
+interface-react/dist/
+jade-mas/lib/*.jar
+jade-mas/build/
+jade-mas/target/
+tests/fixtures/cv_camille_martin*.pdf
+tests/fixtures/cv_camille_martin.docx
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

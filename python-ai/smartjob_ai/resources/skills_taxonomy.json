@@ -1,0 +1,1981 @@
+{
+ "version": "1.0",
+ "description": "Référentiel de compétences SmartJob (FR/EN). 'implies' : compétence induite (ex. Django ⇒ Python).",
+ "technical": {
+  "Python": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "python3",
+    "python 3"
+   ],
+   "implies": []
+  },
+  "Java": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "java 8",
+    "java 11",
+    "java 17",
+    "java 21",
+    "j2ee",
+    "jee"
+   ],
+   "implies": []
+  },
+  "JavaScript": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "javascript",
+    "js",
+    "ecmascript",
+    "es6"
+   ],
+   "implies": []
+  },
+  "TypeScript": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "typescript"
+   ],
+   "implies": []
+  },
+  "C": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "langage c",
+    "c/c++",
+    "programmation c",
+    "en c/c++",
+    "c ansi"
+   ],
+   "implies": [],
+   "no_name_match": true
+  },
+  "C++": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "cpp",
+    "c plus plus"
+   ],
+   "implies": []
+  },
+  "C#": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "csharp",
+    "c sharp"
+   ],
+   "implies": []
+  },
+  "Go": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "golang"
+   ],
+   "implies": [],
+   "case_sensitive": true
+  },
+  "Rust": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Kotlin": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Scala": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "R": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "langage r",
+    "r language",
+    "rstudio",
+    "r programming",
+    "r/python",
+    "python/r",
+    "python, r"
+   ],
+   "implies": [],
+   "no_name_match": true
+  },
+  "PHP": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Ruby": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Swift": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "MATLAB": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "matlab"
+   ],
+   "implies": []
+  },
+  "Julia": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "julia lang",
+    "langage julia",
+    "julialang"
+   ],
+   "implies": [],
+   "no_name_match": true
+  },
+  "Bash": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "shell",
+    "shell scripting",
+    "scripting bash",
+    "zsh"
+   ],
+   "implies": []
+  },
+  "SQL": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "langage sql",
+    "t-sql",
+    "pl/sql",
+    "plsql"
+   ],
+   "implies": []
+  },
+  "Perl": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Dart": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Haskell": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Prolog": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "VBA": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "excel vba"
+   ],
+   "implies": []
+  },
+  "SAS": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": [],
+   "case_sensitive": true
+  },
+  "Lisp": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Elixir": {
+   "category": "Langages de programmation",
+   "aliases": [],
+   "implies": []
+  },
+  "Assembleur": {
+   "category": "Langages de programmation",
+   "aliases": [
+    "assembly",
+    "assembler"
+   ],
+   "implies": []
+  },
+  "Machine Learning": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "apprentissage automatique",
+    "apprentissage machine",
+    "ml"
+   ],
+   "implies": []
+  },
+  "Deep Learning": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "apprentissage profond",
+    "réseaux de neurones",
+    "neural networks",
+    "réseaux neuronaux"
+   ],
+   "implies": []
+  },
+  "NLP": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "traitement automatique du langage",
+    "traitement du langage naturel",
+    "natural language processing"
+   ],
+   "implies": []
+  },
+  "Computer Vision": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "vision par ordinateur",
+    "vision artificielle",
+    "traitement d'images",
+    "image processing"
+   ],
+   "implies": []
+  },
+  "LLM": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "large language models",
+    "large language model",
+    "grands modèles de langage",
+    "llms",
+    "ia générative",
+    "generative ai",
+    "genai"
+   ],
+   "implies": []
+  },
+  "RAG": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "retrieval augmented generation",
+    "retrieval-augmented generation"
+   ],
+   "implies": []
+  },
+  "Prompt Engineering": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "prompt engineering",
+    "ingénierie de prompts"
+   ],
+   "implies": []
+  },
+  "Data Analysis": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "analyse de données",
+    "data analysis",
+    "analyse des données"
+   ],
+   "implies": []
+  },
+  "Data Visualization": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "visualisation de données",
+    "dataviz",
+    "data visualization"
+   ],
+   "implies": []
+  },
+  "Statistiques": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "statistics",
+    "statistique",
+    "statistical modeling",
+    "modélisation statistique"
+   ],
+   "implies": []
+  },
+  "Time Series": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "séries temporelles",
+    "time series",
+    "forecasting",
+    "prévision"
+   ],
+   "implies": []
+  },
+  "Reinforcement Learning": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "apprentissage par renforcement",
+    "reinforcement learning"
+   ],
+   "implies": []
+  },
+  "Recommender Systems": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "systèmes de recommandation",
+    "recommendation systems"
+   ],
+   "implies": []
+  },
+  "MLOps": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "ml ops"
+   ],
+   "implies": []
+  },
+  "Feature Engineering": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": []
+  },
+  "A/B Testing": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "ab testing",
+    "a/b test",
+    "tests a/b"
+   ],
+   "implies": []
+  },
+  "Data Mining": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "fouille de données",
+    "data mining"
+   ],
+   "implies": []
+  },
+  "Systèmes multi-agents": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "multi-agent systems",
+    "multi-agents",
+    "système multi-agents",
+    "sma",
+    "multi-agent"
+   ],
+   "implies": []
+  },
+  "Big Data": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "big data",
+    "données massives"
+   ],
+   "implies": []
+  },
+  "Scikit-learn": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "scikit-learn",
+    "sklearn",
+    "scikit learn"
+   ],
+   "implies": [
+    "Python",
+    "Machine Learning"
+   ]
+  },
+  "TensorFlow": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "tensorflow",
+    "tf2"
+   ],
+   "implies": [
+    "Python",
+    "Deep Learning"
+   ]
+  },
+  "Keras": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Python",
+    "Deep Learning"
+   ]
+  },
+  "PyTorch": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "pytorch",
+    "torch"
+   ],
+   "implies": [
+    "Python",
+    "Deep Learning"
+   ]
+  },
+  "XGBoost": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "xgboost"
+   ],
+   "implies": [
+    "Machine Learning"
+   ]
+  },
+  "LightGBM": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Machine Learning"
+   ]
+  },
+  "Pandas": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "pandas"
+   ],
+   "implies": [
+    "Python"
+   ]
+  },
+  "NumPy": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "numpy"
+   ],
+   "implies": [
+    "Python"
+   ]
+  },
+  "SciPy": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Python"
+   ]
+  },
+  "Matplotlib": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Python",
+    "Data Visualization"
+   ]
+  },
+  "Seaborn": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Python",
+    "Data Visualization"
+   ]
+  },
+  "Plotly": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Data Visualization"
+   ]
+  },
+  "spaCy": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "spacy"
+   ],
+   "implies": [
+    "NLP",
+    "Python"
+   ]
+  },
+  "NLTK": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "NLP",
+    "Python"
+   ]
+  },
+  "Hugging Face": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "huggingface",
+    "transformers",
+    "hugging face transformers"
+   ],
+   "implies": [
+    "NLP",
+    "Deep Learning"
+   ]
+  },
+  "Sentence Transformers": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "sentence-transformers",
+    "sentence transformers"
+   ],
+   "implies": [
+    "NLP"
+   ]
+  },
+  "LangChain": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "langchain"
+   ],
+   "implies": [
+    "LLM"
+   ]
+  },
+  "LlamaIndex": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "llamaindex",
+    "llama index"
+   ],
+   "implies": [
+    "LLM"
+   ]
+  },
+  "OpenCV": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "opencv"
+   ],
+   "implies": [
+    "Computer Vision"
+   ]
+  },
+  "YOLO": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Computer Vision"
+   ]
+  },
+  "MLflow": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "mlflow"
+   ],
+   "implies": [
+    "MLOps"
+   ]
+  },
+  "Kubeflow": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "MLOps"
+   ]
+  },
+  "Jupyter": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "jupyter notebook",
+    "jupyterlab",
+    "notebooks jupyter"
+   ],
+   "implies": []
+  },
+  "Streamlit": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Python"
+   ]
+  },
+  "Gradio": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": [
+    "Python"
+   ]
+  },
+  "JADE": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "jade framework",
+    "java agent development"
+   ],
+   "implies": [
+    "Java",
+    "Systèmes multi-agents"
+   ]
+  },
+  "Weka": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": []
+  },
+  "Tableau": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "tableau software",
+    "tableau desktop"
+   ],
+   "implies": [
+    "Data Visualization"
+   ],
+   "no_name_match": true
+  },
+  "Power BI": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "powerbi",
+    "power-bi"
+   ],
+   "implies": [
+    "Data Visualization"
+   ]
+  },
+  "Looker": {
+   "category": "Data Science & IA",
+   "aliases": [],
+   "implies": []
+  },
+  "Qlik": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "qlikview",
+    "qlik sense"
+   ],
+   "implies": []
+  },
+  "Excel": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "microsoft excel",
+    "ms excel"
+   ],
+   "implies": []
+  },
+  "Vector Databases": {
+   "category": "Data Science & IA",
+   "aliases": [
+    "base de données vectorielle",
+    "bases vectorielles",
+    "vector database",
+    "pinecone",
+    "faiss",
+    "chromadb",
+    "weaviate",
+    "qdrant"
+   ],
+   "implies": []
+  },
+  "Apache Spark": {
+   "category": "Data Engineering",
+   "aliases": [
+    "spark",
+    "pyspark",
+    "spark sql"
+   ],
+   "implies": [
+    "Big Data"
+   ]
+  },
+  "Hadoop": {
+   "category": "Data Engineering",
+   "aliases": [
+    "hdfs",
+    "mapreduce"
+   ],
+   "implies": [
+    "Big Data"
+   ]
+  },
+  "Apache Kafka": {
+   "category": "Data Engineering",
+   "aliases": [
+    "kafka"
+   ],
+   "implies": []
+  },
+  "Apache Airflow": {
+   "category": "Data Engineering",
+   "aliases": [
+    "airflow"
+   ],
+   "implies": []
+  },
+  "dbt": {
+   "category": "Data Engineering",
+   "aliases": [
+    "data build tool"
+   ],
+   "implies": [],
+   "case_sensitive": true
+  },
+  "ETL": {
+   "category": "Data Engineering",
+   "aliases": [
+    "elt",
+    "pipelines de données",
+    "data pipelines",
+    "data pipeline"
+   ],
+   "implies": []
+  },
+  "Data Warehouse": {
+   "category": "Data Engineering",
+   "aliases": [
+    "entrepôt de données",
+    "datawarehouse",
+    "data warehousing"
+   ],
+   "implies": []
+  },
+  "Snowflake": {
+   "category": "Data Engineering",
+   "aliases": [],
+   "implies": []
+  },
+  "BigQuery": {
+   "category": "Data Engineering",
+   "aliases": [
+    "google bigquery"
+   ],
+   "implies": []
+  },
+  "Databricks": {
+   "category": "Data Engineering",
+   "aliases": [],
+   "implies": []
+  },
+  "Apache Flink": {
+   "category": "Data Engineering",
+   "aliases": [
+    "flink"
+   ],
+   "implies": []
+  },
+  "Hive": {
+   "category": "Data Engineering",
+   "aliases": [
+    "apache hive"
+   ],
+   "implies": []
+  },
+  "Talend": {
+   "category": "Data Engineering",
+   "aliases": [],
+   "implies": []
+  },
+  "Informatica": {
+   "category": "Data Engineering",
+   "aliases": [],
+   "implies": []
+  },
+  "PostgreSQL": {
+   "category": "Bases de données",
+   "aliases": [
+    "postgres",
+    "postgresql",
+    "psql"
+   ],
+   "implies": [
+    "SQL"
+   ]
+  },
+  "MySQL": {
+   "category": "Bases de données",
+   "aliases": [
+    "mariadb"
+   ],
+   "implies": [
+    "SQL"
+   ]
+  },
+  "Oracle Database": {
+   "category": "Bases de données",
+   "aliases": [
+    "oracle db",
+    "oracle database",
+    "base oracle"
+   ],
+   "implies": [
+    "SQL"
+   ]
+  },
+  "SQL Server": {
+   "category": "Bases de données",
+   "aliases": [
+    "microsoft sql server",
+    "mssql",
+    "sql server"
+   ],
+   "implies": [
+    "SQL"
+   ]
+  },
+  "SQLite": {
+   "category": "Bases de données",
+   "aliases": [],
+   "implies": [
+    "SQL"
+   ]
+  },
+  "MongoDB": {
+   "category": "Bases de données",
+   "aliases": [
+    "mongo"
+   ],
+   "implies": []
+  },
+  "Redis": {
+   "category": "Bases de données",
+   "aliases": [],
+   "implies": []
+  },
+  "Cassandra": {
+   "category": "Bases de données",
+   "aliases": [],
+   "implies": []
+  },
+  "Elasticsearch": {
+   "category": "Bases de données",
+   "aliases": [
+    "elastic search",
+    "elk"
+   ],
+   "implies": []
+  },
+  "Neo4j": {
+   "category": "Bases de données",
+   "aliases": [],
+   "implies": []
+  },
+  "DynamoDB": {
+   "category": "Bases de données",
+   "aliases": [],
+   "implies": []
+  },
+  "Firebase": {
+   "category": "Bases de données",
+   "aliases": [
+    "firestore"
+   ],
+   "implies": []
+  },
+  "SQLAlchemy": {
+   "category": "Bases de données",
+   "aliases": [
+    "sqlalchemy"
+   ],
+   "implies": [
+    "Python",
+    "SQL"
+   ]
+  },
+  "Hibernate": {
+   "category": "Bases de données",
+   "aliases": [
+    "jpa"
+   ],
+   "implies": [
+    "Java"
+   ]
+  },
+  "NoSQL": {
+   "category": "Bases de données",
+   "aliases": [
+    "no-sql",
+    "nosql"
+   ],
+   "implies": []
+  },
+  "HTML": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "html5"
+   ],
+   "implies": []
+  },
+  "CSS": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "css3",
+    "sass",
+    "scss"
+   ],
+   "implies": []
+  },
+  "React": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "react.js",
+    "reactjs",
+    "react js"
+   ],
+   "implies": [
+    "JavaScript"
+   ],
+   "case_sensitive": true
+  },
+  "Angular": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "angularjs",
+    "angular.js"
+   ],
+   "implies": [
+    "TypeScript"
+   ]
+  },
+  "Vue.js": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "vuejs",
+    "vue js",
+    "nuxt"
+   ],
+   "implies": [
+    "JavaScript"
+   ]
+  },
+  "Next.js": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "nextjs",
+    "next js"
+   ],
+   "implies": [
+    "React"
+   ]
+  },
+  "Node.js": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "nodejs",
+    "node js"
+   ],
+   "implies": [
+    "JavaScript"
+   ]
+  },
+  "Express": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "express.js",
+    "expressjs"
+   ],
+   "implies": [
+    "Node.js"
+   ],
+   "no_name_match": true
+  },
+  "NestJS": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "nest.js",
+    "nestjs"
+   ],
+   "implies": [
+    "Node.js",
+    "TypeScript"
+   ]
+  },
+  "Django": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "django rest framework",
+    "drf"
+   ],
+   "implies": [
+    "Python"
+   ]
+  },
+  "Flask": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": [
+    "Python"
+   ]
+  },
+  "FastAPI": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "fast api"
+   ],
+   "implies": [
+    "Python"
+   ]
+  },
+  "Spring": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "spring framework",
+    "spring mvc"
+   ],
+   "implies": [
+    "Java"
+   ]
+  },
+  "Spring Boot": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "springboot",
+    "spring-boot"
+   ],
+   "implies": [
+    "Java",
+    "Spring"
+   ]
+  },
+  "Laravel": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": [
+    "PHP"
+   ]
+  },
+  "Symfony": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": [
+    "PHP"
+   ]
+  },
+  "Ruby on Rails": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "rails",
+    "ror"
+   ],
+   "implies": [
+    "Ruby"
+   ]
+  },
+  ".NET": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "dotnet",
+    "asp.net",
+    ".net core",
+    "dot net"
+   ],
+   "implies": [
+    "C#"
+   ]
+  },
+  "REST API": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "api rest",
+    "restful",
+    "api restful",
+    "web services",
+    "services web",
+    "apis rest"
+   ],
+   "implies": []
+  },
+  "GraphQL": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": []
+  },
+  "gRPC": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "grpc"
+   ],
+   "implies": []
+  },
+  "Microservices": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "micro-services",
+    "microservices",
+    "architecture microservices"
+   ],
+   "implies": []
+  },
+  "WebSockets": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "websocket"
+   ],
+   "implies": []
+  },
+  "jQuery": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": [
+    "JavaScript"
+   ]
+  },
+  "Bootstrap": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": [
+    "CSS"
+   ]
+  },
+  "Tailwind CSS": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "tailwind",
+    "tailwindcss"
+   ],
+   "implies": [
+    "CSS"
+   ]
+  },
+  "Redux": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": [
+    "React"
+   ]
+  },
+  "OAuth": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "oauth2",
+    "openid connect",
+    "oidc"
+   ],
+   "implies": []
+  },
+  "JWT": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "json web token"
+   ],
+   "implies": []
+  },
+  "Swagger": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "openapi"
+   ],
+   "implies": []
+  },
+  "Maven": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "apache maven"
+   ],
+   "implies": [
+    "Java"
+   ]
+  },
+  "Gradle": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": [
+    "Java"
+   ]
+  },
+  "JUnit": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "junit5"
+   ],
+   "implies": [
+    "Java"
+   ]
+  },
+  "Pytest": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "pytest"
+   ],
+   "implies": [
+    "Python"
+   ]
+  },
+  "Selenium": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": []
+  },
+  "Playwright": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": []
+  },
+  "Cypress": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": []
+  },
+  "Jest": {
+   "category": "Développement Web & Backend",
+   "aliases": [],
+   "implies": [
+    "JavaScript"
+   ]
+  },
+  "Web Scraping": {
+   "category": "Développement Web & Backend",
+   "aliases": [
+    "scraping",
+    "web scraping",
+    "beautifulsoup",
+    "beautiful soup",
+    "scrapy"
+   ],
+   "implies": []
+  },
+  "Android": {
+   "category": "Mobile",
+   "aliases": [
+    "android sdk"
+   ],
+   "implies": []
+  },
+  "iOS": {
+   "category": "Mobile",
+   "aliases": [
+    "ios"
+   ],
+   "implies": []
+  },
+  "Flutter": {
+   "category": "Mobile",
+   "aliases": [],
+   "implies": [
+    "Dart"
+   ]
+  },
+  "React Native": {
+   "category": "Mobile",
+   "aliases": [
+    "react-native"
+   ],
+   "implies": [
+    "React"
+   ]
+  },
+  "Xamarin": {
+   "category": "Mobile",
+   "aliases": [],
+   "implies": []
+  },
+  "AWS": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "amazon web services",
+    "aws lambda",
+    "ec2",
+    "s3",
+    "sagemaker"
+   ],
+   "implies": []
+  },
+  "Azure": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "microsoft azure",
+    "azure devops",
+    "azure ml"
+   ],
+   "implies": []
+  },
+  "GCP": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "google cloud",
+    "google cloud platform",
+    "vertex ai"
+   ],
+   "implies": []
+  },
+  "Docker": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "conteneurisation",
+    "containerization",
+    "docker compose",
+    "docker-compose"
+   ],
+   "implies": []
+  },
+  "Kubernetes": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "k8s",
+    "kubectl",
+    "helm",
+    "openshift"
+   ],
+   "implies": []
+  },
+  "Terraform": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "infrastructure as code",
+    "iac"
+   ],
+   "implies": []
+  },
+  "Ansible": {
+   "category": "Cloud & DevOps",
+   "aliases": [],
+   "implies": []
+  },
+  "CI/CD": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "ci cd",
+    "intégration continue",
+    "continuous integration",
+    "déploiement continu",
+    "continuous delivery",
+    "continuous deployment"
+   ],
+   "implies": []
+  },
+  "Jenkins": {
+   "category": "Cloud & DevOps",
+   "aliases": [],
+   "implies": [
+    "CI/CD"
+   ]
+  },
+  "GitLab CI": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "gitlab-ci",
+    "gitlab ci/cd"
+   ],
+   "implies": [
+    "CI/CD",
+    "Git"
+   ]
+  },
+  "GitHub Actions": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "github actions"
+   ],
+   "implies": [
+    "CI/CD",
+    "Git"
+   ]
+  },
+  "Git": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "github",
+    "gitlab",
+    "bitbucket",
+    "versioning",
+    "contrôle de version"
+   ],
+   "implies": []
+  },
+  "Linux": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "unix",
+    "ubuntu",
+    "debian",
+    "centos",
+    "red hat",
+    "rhel"
+   ],
+   "implies": []
+  },
+  "Nginx": {
+   "category": "Cloud & DevOps",
+   "aliases": [],
+   "implies": []
+  },
+  "Apache HTTP Server": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "apache httpd",
+    "apache2"
+   ],
+   "implies": []
+  },
+  "Prometheus": {
+   "category": "Cloud & DevOps",
+   "aliases": [],
+   "implies": []
+  },
+  "Grafana": {
+   "category": "Cloud & DevOps",
+   "aliases": [],
+   "implies": []
+  },
+  "Monitoring": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "supervision",
+    "observabilité",
+    "observability"
+   ],
+   "implies": []
+  },
+  "DevOps": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "dev ops"
+   ],
+   "implies": []
+  },
+  "SRE": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "site reliability engineering"
+   ],
+   "implies": [],
+   "case_sensitive": true
+  },
+  "Serverless": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "serverless",
+    "sans serveur"
+   ],
+   "implies": []
+  },
+  "Cybersécurité": {
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "cybersecurity",
+    "sécurité informatique",
+    "sécurité des systèmes d'information",
+    "ssi"
+   ],
+   "implies": []
+  },
+  "Réseaux": {
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "networking",
+    "tcp/ip",
+    "réseaux informatiques",
+    "administration réseau",
+    "administration réseaux",
+    "cisco"
+   ],
+   "implies": [],
+   "no_name_match": true
+  },
+  "Pentest": {
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "tests d'intrusion",
+    "penetration testing",
+    "pentesting"
+   ],
+   "implies": []
+  },
+  "RGPD": {
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "gdpr",
+    "protection des données"
+   ],
+   "implies": []
+  },
+  "Cryptographie": {
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "cryptography",
+    "chiffrement"
+   ],
+   "implies": []
+  },
+  "Agile": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "méthodes agiles",
+    "méthodologie agile",
+    "agilité",
+    "agile methodologies"
+   ],
+   "implies": []
+  },
+  "Scrum": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "scrum master"
+   ],
+   "implies": [
+    "Agile"
+   ]
+  },
+  "Kanban": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [],
+   "implies": [
+    "Agile"
+   ]
+  },
+  "Jira": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "atlassian jira"
+   ],
+   "implies": []
+  },
+  "Confluence": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [],
+   "implies": []
+  },
+  "Gestion de projet": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "project management",
+    "gestion de projets",
+    "conduite de projet",
+    "chef de projet"
+   ],
+   "implies": []
+  },
+  "UML": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "merise",
+    "modélisation uml"
+   ],
+   "implies": []
+  },
+  "Design Patterns": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "patrons de conception",
+    "design pattern"
+   ],
+   "implies": []
+  },
+  "TDD": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "test driven development",
+    "développement piloté par les tests"
+   ],
+   "implies": []
+  },
+  "Tests unitaires": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "unit testing",
+    "unit tests",
+    "tests unitaires",
+    "tests automatisés",
+    "automated testing"
+   ],
+   "implies": []
+  },
+  "Clean Code": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "clean architecture",
+    "principes solid",
+    "solid principles"
+   ],
+   "implies": []
+  },
+  "POO": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "programmation orientée objet",
+    "object-oriented programming",
+    "oop",
+    "orienté objet"
+   ],
+   "implies": []
+  },
+  "ITIL": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [],
+   "implies": []
+  },
+  "Prince2": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [],
+   "implies": []
+  },
+  "PMP": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [],
+   "implies": [],
+   "case_sensitive": true
+  },
+  "Lean": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [
+    "lean management"
+   ],
+   "implies": []
+  },
+  "Design Thinking": {
+   "category": "Méthodes & Gestion de projet",
+   "aliases": [],
+   "implies": []
+  },
+  "Figma": {
+   "category": "Outils & Logiciels",
+   "aliases": [],
+   "implies": []
+  },
+  "Photoshop": {
+   "category": "Outils & Logiciels",
+   "aliases": [
+    "adobe photoshop"
+   ],
+   "implies": []
+  },
+  "SAP": {
+   "category": "Outils & Logiciels",
+   "aliases": [],
+   "implies": [],
+   "case_sensitive": true
+  },
+  "Salesforce": {
+   "category": "Outils & Logiciels",
+   "aliases": [],
+   "implies": []
+  },
+  "ERP": {
+   "category": "Outils & Logiciels",
+   "aliases": [
+    "progiciel de gestion intégré"
+   ],
+   "implies": []
+  },
+  "CRM": {
+   "category": "Outils & Logiciels",
+   "aliases": [],
+   "implies": []
+  },
+  "Microsoft Office": {
+   "category": "Outils & Logiciels",
+   "aliases": [
+    "ms office",
+    "suite office",
+    "word, excel",
+    "pack office",
+    "office 365"
+   ],
+   "implies": []
+  },
+  "LaTeX": {
+   "category": "Outils & Logiciels",
+   "aliases": [
+    "latex"
+   ],
+   "implies": []
+  },
+  "Postman": {
+   "category": "Outils & Logiciels",
+   "aliases": [],
+   "implies": []
+  },
+  "VS Code": {
+   "category": "Outils & Logiciels",
+   "aliases": [
+    "visual studio code",
+    "vscode"
+   ],
+   "implies": []
+  },
+  "IntelliJ": {
+   "category": "Outils & Logiciels",
+   "aliases": [
+    "intellij idea"
+   ],
+   "implies": []
+  },
+  "Eclipse": {
+   "category": "Outils & Logiciels",
+   "aliases": [],
+   "implies": []
+  }
+ },
+ "soft": {
+  "Communication": {
+   "aliases": [
+    "communication",
+    "communicant",
+    "communicante",
+    "bon relationnel",
+    "aisance relationnelle",
+    "communication skills",
+    "excellent communicator"
+   ]
+  },
+  "Travail en équipe": {
+   "aliases": [
+    "travail en équipe",
+    "esprit d'équipe",
+    "teamwork",
+    "team player",
+    "collaboratif",
+    "collaborative",
+    "team spirit"
+   ]
+  },
+  "Leadership": {
+   "aliases": [
+    "leadership",
+    "leader",
+    "management d'équipe",
+    "encadrement",
+    "team lead",
+    "manager une équipe"
+   ]
+  },
+  "Autonomie": {
+   "aliases": [
+    "autonomie",
+    "autonome",
+    "autonomous",
+    "self-motivated"
+   ]
+  },
+  "Rigueur": {
+   "aliases": [
+    "rigueur",
+    "rigoureux",
+    "rigoureuse",
+    "attention to detail",
+    "sens du détail",
+    "meticulous"
+   ]
+  },
+  "Esprit d'analyse": {
+   "aliases": [
+    "esprit d'analyse",
+    "capacité d'analyse",
+    "analytique",
+    "analytical",
+    "analytical skills",
+    "esprit analytique",
+    "sens de l'analyse"
+   ]
+  },
+  "Résolution de problèmes": {
+   "aliases": [
+    "résolution de problèmes",
+    "problem solving",
+    "problem-solving",
+    "résoudre des problèmes"
+   ]
+  },
+  "Adaptabilité": {
+   "aliases": [
+    "adaptabilité",
+    "capacité d'adaptation",
+    "flexibilité",
+    "adaptable",
+    "adaptability"
+   ]
+  },
+  "Curiosité": {
+   "aliases": [
+    "curiosité",
+    "curieux",
+    "curieuse",
+    "curious",
+    "curiosity",
+    "soif d'apprendre",
+    "eager to learn"
+   ]
+  },
+  "Créativité": {
+   "aliases": [
+    "créativité",
+    "créatif",
+    "créative",
+    "creative",
+    "creativity",
+    "innovant"
+   ]
+  },
+  "Organisation": {
+   "aliases": [
+    "sens de l'organisation",
+    "organisé",
+    "organisée",
+    "organized",
+    "organisational skills",
+    "gestion du temps",
+    "time management",
+    "gestion des priorités"
+   ],
+   "no_name_match": true
+  },
+  "Proactivité": {
+   "aliases": [
+    "proactivité",
+    "proactif",
+    "proactive",
+    "force de proposition",
+    "prise d'initiative",
+    "initiative"
+   ]
+  },
+  "Esprit critique": {
+   "aliases": [
+    "esprit critique",
+    "critical thinking",
+    "esprit de synthèse",
+    "synthesis"
+   ]
+  },
+  "Pédagogie": {
+   "aliases": [
+    "pédagogie",
+    "pédagogue",
+    "vulgarisation",
+    "mentoring",
+    "mentorat",
+    "tutorat"
+   ]
+  },
+  "Gestion du stress": {
+   "aliases": [
+    "gestion du stress",
+    "résistance au stress",
+    "stress management",
+    "sang-froid",
+    "travailler sous pression",
+    "work under pressure"
+   ]
+  },
+  "Orientation client": {
+   "aliases": [
+    "orientation client",
+    "sens du service",
+    "customer focus",
+    "relation client",
+    "customer-oriented"
+   ]
+  },
+  "Négociation": {
+   "aliases": [
+    "négociation",
+    "negotiation"
+   ]
+  },
+  "Persévérance": {
+   "aliases": [
+    "persévérance",
+    "persévérant",
+    "tenace",
+    "ténacité",
+    "perseverance"
+   ]
+  },
+  "Prise de parole": {
+   "aliases": [
+    "prise de parole en public",
+    "public speaking",
+    "présentations orales"
+   ]
+  },
+  "Sens des responsabilités": {
+   "aliases": [
+    "sens des responsabilités",
+    "fiable",
+    "reliability",
+    "dependable"
+   ]
+  }
+ },
+ "languages": {
+  "Français": {
+   "aliases": [
+    "français",
+    "french",
+    "francais"
+   ]
+  },
+  "Anglais": {
+   "aliases": [
+    "anglais",
+    "english"
+   ]
+  },
+  "Espagnol": {
+   "aliases": [
+    "espagnol",
+    "spanish",
+    "español"
+   ]
+  },
+  "Allemand": {
+   "aliases": [
+    "allemand",
+    "german",
+    "deutsch"
+   ]
+  },
+  "Italien": {
+   "aliases": [
+    "italien",
+    "italian"
+   ]
+  },
+  "Arabe": {
+   "aliases": [
+    "arabe",
+    "arabic"
+   ]
+  },
+  "Chinois": {
+   "aliases": [
+    "chinois",
+    "mandarin",
+    "chinese"
+   ]
+  },
+  "Portugais": {
+   "aliases": [
+    "portugais",
+    "portuguese"
+   ]
+  },
+  "Russe": {
+   "aliases": [
+    "russe",
+    "russian"
+   ]
+  },
+  "Japonais": {
+   "aliases": [
+    "japonais",
+    "japanese"
+   ]
+  },
+  "Néerlandais": {
+   "aliases": [
+    "néerlandais",
+    "dutch"
+   ]
+  },
+  "Turc": {
+   "aliases": [
+    "turc",
+    "turkish"
+   ]
+  },
+  "Berbère": {
+   "aliases": [
+    "berbère",
+    "amazigh",
+    "tamazight",
+    "kabyle"
+   ]
+  },
+  "Wolof": {
+   "aliases": [
+    "wolof"
+   ]
+  }
+ }
+}
